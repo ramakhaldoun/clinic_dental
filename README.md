@@ -1,5 +1,16 @@
 # MedAssist Dental
 
+<p align="center">
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
+  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white">
+  <img alt="HTML" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222">
+</p>
+
+> A bilingual dental-care platform prototype for discovering specialties and dentists, exploring patient and clinic workspaces, and previewing appointment booking.
+
+
 MedAssist Dental is a Laravel frontend for exploring dental specialties, finding dentists, and previewing appointment booking. It includes 38 desktop screens across the public site, account flow, patient portal, dentist workspace, and clinic administration. The interface supports English and Arabic, with a right-to-left layout in Arabic.
 
 ## Project references
